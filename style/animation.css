@@ -1,0 +1,140 @@
+.show{
+    animation: Moveout 4s forwards ;
+}
+.hide{
+    animation: Movein 4s forwards ;
+}
+
+
+@keyframes Moveout {
+    10%{bottom: 25vh;}
+    100%{bottom: 75vh;}
+}
+@keyframes Movein {
+    0%{bottom: 75vh}
+    100%{bottom:25vh;}  
+}
+.flip{
+    animation: flip 1s forwards ease-in-out;
+}
+@keyframes flip{
+    0%{
+        transform: rotatey(0deg);
+    }
+    50%{
+        transform: rotatey(90deg);   
+    }
+    100%{
+        transform: rotatey(0deg);
+    }
+}
+
+.switch {
+    animation: switch 1s forwards ease-in;
+}
+@keyframes switch {
+    0%{
+    }
+    50%{
+        transform:translateY(20vh);   
+    }
+    100%{
+        
+    }
+}
+
+
+.navbuttona{
+    animation: navbtn 3s linear forwards;
+}
+@keyframes navbtn {
+        2%{
+            color: white;
+            font-size: 5vh;
+        }
+        32%{
+            font-size: 3vh;
+        }
+        33%{
+            font-size: 7vh;
+        }
+        65%{
+            font-size: 3vh;
+        }
+        66%{
+            font-size: 5vh;
+        }
+        100%{
+            height: 20vh;
+            color: white;
+            background-color: 58878e;
+        }
+}
+
+
+.navbuttona2{
+    animation: navbtn2 3s linear forwards;
+}
+@keyframes navbtn2 {
+        2%{
+            color: rgb(0, 0, 0);
+            font-size: 5vh;
+        }
+        32%{
+            font-size: 3vh;
+        }
+        33%{
+            font-size: 7vh;
+        }
+        65%{
+            font-size: 3vh;
+        }
+        95%{
+            font-size: 5vh;
+        }
+        100%{
+            color: white;
+            height: 8vh;
+        }
+}
+
+.navbuttonelapse{
+    animation: navbuttonelapse 4s both;
+}
+
+@keyframes navbuttonelapse {
+    0%{     height: 20vh;
+            color: rgba(255, 255, 255, 0);
+            background-color: 58878e;
+        }
+    95%{
+        height: 0vh;
+        color: rgba(255, 255, 255, 0);
+        background-color: 58878e;
+    }
+    100%{}
+}
+
+.navbuttonelapse2{
+    animation: navbuttonelapse2 4s both;
+}
+
+@keyframes navbuttonelapse2 {
+    0%{
+        height: 8vh;
+    }
+    9%{background-color: white;}
+    10%{     height: 0vh;
+            
+            color: rgba(255, 255, 255, 0);
+            background-color: 58878e;
+        }
+    95%{
+        height: 20vh;
+        
+        color: rgba(255, 255, 255, 0);
+        background-color: 58878e;
+    }
+    100%{color: rgba(255, 255, 255, 0);
+      background-color: 58878e;}
+}

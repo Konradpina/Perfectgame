@@ -1,0 +1,128 @@
+.bottom{
+    position: absolute;
+    bottom: 0vh;
+    left: 0vw;
+    right: 0vw;
+    top:76vh;
+    z-index: 12;
+    justify-content: center;
+}
+.Top{
+    display: flex;
+    width: 100vw;
+    
+    z-index: 12;
+}
+.Scala{
+width: 80vw;
+height: 5vh;
+margin-left: 10vw;
+background-color: rgb(255, 255, 255);
+display: flex;
+
+}
+.selement{
+    flex:1;
+    height: 100%;
+    border-left: black 1px solid;
+    border-right: black 1px solid;
+    border-bottom: black 1px solid;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    font-size: 3vh;
+}
+.eigkarte{
+    background-color: aliceblue;
+    width: 40vw;
+    height: 15vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.cardside{
+    border-left: 2px black solid;
+    border-bottom: 2px black solid;
+    border-top: 2px black solid;
+    border-right: 2px black solid;
+    display: grid;
+    grid-template-rows: 1fr;
+    justify-content: center;
+}
+.arrow{
+    text-align: center;
+    font-size: 4vh;
+}
+
+.nav{
+    display: flex;
+    flex:1;
+    height: 25vh;
+    justify-content: space-between;
+    align-items:end;
+}
+
+
+.boxboder{
+    position: absolute;
+    top: 24.5vh;
+    bottom: 24.5vh;
+    left: 9.2vw;
+    right: 9.2vw;
+    z-index: 4;
+    display: flex;
+    border: 1vw rgb(0, 0, 0) solid;
+}
+
+
+.navbutton{
+    height: 10vh;
+    width: 40vw;
+    
+    background-color: white;
+    border: black 0.3vw solid;
+    justify-content: center;
+    transition: 1s;
+}
+
+.navsides{
+    height: 10vh;
+    width: 5vh;
+    border-top-left-radius: 2.5vw;
+    border-top-right-radius: 2.5vw;
+    border: black solid 1px;
+    background-color: rgb(40, 120, 48);
+    transition: all 0.2s;
+}
+.navsides:hover{
+    transform: translateY(2vh);
+    background-color: rgb(120, 40, 40);
+}
+
+.scorebox{
+    margin-top: 24.35vh;
+    width: 10vw;
+    display: grid;
+    background-color: #ffffff;
+    height: 51vh;
+    align-items: center;
+    justify-content: center;
+
+}
+.scoremaker{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    width: 10vw;
+    height: 4.9vh;
+
+
+}
+
+.NextPerson{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    align-items: center;
+    justify-content: center;
+}

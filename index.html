@@ -1,0 +1,54 @@
+<html>
+    <head>
+    <title>Pefrect</title>
+    <link rel="stylesheet" href="style/guessbox.css">
+    <link rel="stylesheet" href="style/animation.css">
+    <link rel="stylesheet" href="style/rest.css">
+    <style>
+        body{
+            overflow: hidden;
+            margin: 0;
+           
+        }
+    </style>
+    
+    </head>
+    <body>
+    
+        <div class="Top">
+            <div id="rScorebox" class="scorebox"></div>
+                <div class="nav">
+                    <button class="navsides">&#x2192</button>
+                    <button class="navbutton" id="navbt">Moveout <div id="dispro"></div></button>
+             
+                    <button class="navsides">&#x2190</button>
+                </div>
+            <div id="lScorebox" class="scorebox">       </div>
+        </div>
+    <div class="sliderbox">
+        <input type="range" id="slider" min="1" max="100" class="slider"> 
+    </div>
+    <div class="boxboder"></div>
+    <div id="hidebox" class="hidebox"></div>
+    <div class="definerbox"><input type="range" id="definer0" min="1" max="50" class="definer r"></div>
+    <div class="definerbox"><input type="range" id="definer1" min="1" max="50" class="definer y"></div>
+    <div class="definerbox"><input type="range" id="definer2" min="1" max="50" class="definer g"></div>
+    <div class="definerbox"><input type="range" id="definer3" min="1" max="50" class="definer y"></div>
+    <div class="definerbox"><input type="range" id="definer4" min="1" max="50" class="definer r"></div>
+    <div class="bottom">
+    <div id="Scala1" class="Scala"></div>
+    <div id="Scala2" class="Scala"></div>
+        <div style="display: flex; width: 100vw; justify-content: center;">
+            <div class="eigkarte" id="eigkarte">
+                <div onclick="cardflip()" class="cardside"><div id="rtext"> Rechter text</div><div class="arrow">&#x2190</div></div>
+                <div onclick="cardflip()" class="cardside"><div id="ltext"> Linker Text</div><div  class="arrow">&#x2192</div></div>
+            </div>
+        </div>
+    </div>
+    <div class="NextPerson">
+        <button onclick="nextperson()">Next person</button>
+    </div>
+    </body>
+    <script src="./script/karten.js"></script>
+    <script src="./script/gameplan.js"></script>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Längenskala</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        .scale-container {
+            position: relative;
+            width: 99vw; /* Gesamtbreite der Skala */
+            height: 50px;
+            border: 2px solid #333;
+            
+        }
+        .scale-marker {
+            position: absolute;
+            width: 2px;
+            height: 20px;
+            background: #333;
+            top: 0;
+            bottom: 0;
+            margin: auto;
+        }
+        .scale-label {
+            position: absolute;
+            font-size: 12px;
+            text-align: center;
+            transform: translateX(-50%);
+        }
+    </style>
+</head>
+<body>
+    <h1>Längenskala von 1 bis 100</h1>
+    <div class="scale-container" id="scaleContainer"></div>
+
+    <script>
+        const container = document.getElementById('scaleContainer');
+        const steps = 100; // Anzahl der Werte von 1 bis 100
+
+        for (let i = 0; i <= steps; i++) {
+            const position = (i / steps) * 100; // Prozentuale Position
+            
+            // Marker erstellen
+            const marker = document.createElement('div');
+            marker.className = 'scale-marker';
+            marker.style.left = position + '%';
+            marker.style.height = (i % 10 === 0) ? '30px' : '20px'; // Längere Linien bei Zehnerschritten
+            container.appendChild(marker);
+
+            // Beschriftung hinzufügen (alle 10 Schritte)
+            if (i % 10 === 0) {
+                const label = document.createElement('div');
+                label.className = 'scale-label';
+                label.style.left = position + '%';
+                label.textContent = i;
+                container.appendChild(label);
+            }
+        }
+    </script>
+</body>
+</html>
